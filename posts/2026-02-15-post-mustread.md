@@ -12,6 +12,6 @@ categories:
 
 本博客没有禁止任何爬虫，如果你需要爬取页面，请按需操作。  
 
-自2026年10月11日起，来自中国大陆地区ip的访问，在访问panghu.bond及drive.panghu.bond时，将对被307重定向至cn.panghu.bond和cndrive.panghu.bond，以优化速度和相关体验
+建议收藏导航站网址，以防止失联  
 
 有任何问题可以发至我的邮箱。
